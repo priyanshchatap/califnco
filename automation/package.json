@@ -1,0 +1,15 @@
+{
+  "name": "califnco-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Firebase rules, seeding, and admin provisioning automation for Califnco",
+  "scripts": {
+    "seed:products": "node scripts/seed-products.mjs",
+    "admin:promote": "node scripts/promote-admin.mjs",
+    "verify:firebase": "node scripts/verify-firebase-auth.mjs",
+    "verify:dealer": "node scripts/verify-dealer-flow.mjs"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}
